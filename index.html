@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Reserve your table at The Olive Garden restaurant.">
+  <title>Book a Table | The Olive Garden</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#">THE <span>OLIVE</span> GARDEN</a>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#menu">Our Menu</a>
+      <a class="nav-button" href="#reservation">Book a Table</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">GOOD FOOD · GOOD MOOD</p>
+        <h1>A table for<br><em>beautiful moments.</em></h1>
+        <p class="hero-text">Fresh ingredients, thoughtful cooking, and warm hospitality. Make your next meal memorable.</p>
+        <a class="primary-button" href="#reservation">Reserve Your Table <span>→</span></a>
+      </div>
+      <div class="hero-note"><span>✦</span> MADE WITH LOVE, SERVED WITH CARE</div>
+    </section>
+
+    <section class="intro" id="about">
+      <p class="eyebrow">WELCOME TO THE OLIVE GARDEN</p>
+      <h2>More than a meal.<br><em>It's an experience.</em></h2>
+      <p>Gather your favourite people and enjoy a relaxed dining experience with delicious food and friendly service.</p>
+    </section>
+
+    <section class="reservation-section" id="reservation">
+      <div class="reservation-copy">
+        <p class="eyebrow">YOUR SEAT IS WAITING</p>
+        <h2>Book your<br><em>table today.</em></h2>
+        <p>Planning a casual lunch, a family dinner, or a special celebration? Tell us when you're coming.</p>
+        <div class="contact-card">
+          <span class="contact-icon">⌖</span>
+          <div><strong>Find us</strong><br><span>123 Garden Street, Chattogram</span></div>
+        </div>
+        <div class="contact-card">
+          <span class="contact-icon">◷</span>
+          <div><strong>Opening hours</strong><br><span>Every day · 12:00 PM – 10:30 PM</span></div>
+        </div>
+      </div>
+
+      <form class="booking-form" action="#" method="get">
+        <h3>Make a reservation</h3>
+        <p class="form-subtitle">Please complete the details below.</p>
+        <div class="form-grid">
+          <label>Your name
+            <input type="text" name="name" placeholder="Enter your name" required>
+          </label>
+          <label>Email address
+            <input type="email" name="email" placeholder="you@example.com" required>
+          </label>
+          <label>Phone number
+            <input type="tel" name="phone" placeholder="+880 1XXXXXXXXX" required>
+          </label>
+          <label>Number of guests
+            <select name="guests" required>
+              <option value="" disabled selected>Select guests</option>
+              <option>1 person</option><option>2 people</option><option>3 people</option>
+              <option>4 people</option><option>5 people</option><option>6 people</option>
+              <option>7+ people</option>
+            </select>
+          </label>
+          <label>Date
+            <input type="date" name="date" required>
+          </label>
+          <label>Time
+            <select name="time" required>
+              <option value="" disabled selected>Select time</option>
+              <option>12:00 PM</option><option>1:00 PM</option><option>2:00 PM</option>
+              <option>3:00 PM</option><option>6:00 PM</option><option>7:00 PM</option>
+              <option>8:00 PM</option><option>9:00 PM</option>
+            </select>
+          </label>
+        </div>
+        <label>Special request <span class="optional">(optional)</span>
+          <textarea name="message" rows="3" placeholder="Any special occasion or request?"></textarea>
+        </label>
+        <button class="submit-button" type="submit">Request a Reservation <span>→</span></button>
+        <p class="form-disclaimer">Demo project: this form displays the booking details in the URL. It does not send a real reservation.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo footer-logo" href="#">THE <span>OLIVE</span> GARDEN</a>
+    <p>Good food. Great company. Always.</p>
+    <small>© 2026 The Olive Garden · Student web project</small>
+  </footer>
+</body>
+</html>
